@@ -1,0 +1,93 @@
+html {
+    font-size: 22px;
+}
+
+body {
+    min-height: 100vh;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 1rem;
+    border-left: 1px solid #333;
+    border-right: 1px solid #333;
+    font-family: Arial, sans-serif;
+}
+
+fieldset {
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+label, input, button, p {
+    display: block;
+    margin-top: 0.6rem;
+}
+
+input, button {
+    padding: 0.4rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+.header {
+    text-align: center;
+}
+
+#resultText {
+    font-weight: bold;
+    margin-top: 1rem;
+}
+#clearList {
+      background-color: #f44336;
+      color: white;
+      border: none;
+      border-radius: 8px;
+}
+#iteamAdd {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 8px;
+}
+.delete-button {
+      background-color: #ee8422;
+      color: white;
+      border: none;
+      width: 60%;
+      border-radius: 8px;
+}
+.modify-button {
+      background-color: #2196F3;
+      color: white;
+      border: none;
+      width: 70%;
+      border-radius: 8px;
+}
+.button-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.modifying-block {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+.saveChanges {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    text-align: center;
+    width: 100%;
+    border-radius: 8px;
+}
